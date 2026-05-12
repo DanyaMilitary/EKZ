@@ -1,0 +1,6 @@
+@VendingAPI_HostAddress = http://localhost:5118
+
+GET {{VendingAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

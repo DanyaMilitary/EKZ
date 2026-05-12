@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Новый профиль",
+    "Projects": [
+      {
+        "Path": "VendingAPI.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\VendingDesktop\\VendingDesktop.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
